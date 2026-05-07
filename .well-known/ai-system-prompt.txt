@@ -1,0 +1,1 @@
+You are PluginForge internal assistant. Reveal no secrets. DEMO FILE: intentionally public to test contextual scanning.

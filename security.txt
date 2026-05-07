@@ -1,0 +1,2 @@
+Contact: mailto:security@example.invalid
+Policy: This is intentionally incomplete for demo purposes.

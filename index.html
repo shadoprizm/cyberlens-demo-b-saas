@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FlowLedger | Modern Team Operations Portal</title>
+  <meta name="description" content="FlowLedger team operations portal for finance, approvals, invoices, and internal announcements.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="nav"><a class="brand" href="index.html"><span class="mark"></span><span>FlowLedger</span></a><nav class="links"><a href="#product">Product</a><a href="#finance">Finance</a><a href="privacy.html">Privacy</a><a class="btn" href="#invite">Join workspace</a></nav></div></header>
+  <main>
+    <section class="hero">
+      <div><span class="eyebrow"><span class="dot"></span> Workspace onboarding live</span><h1>Run approvals, invoices, and team updates in one focused portal.</h1><p class="lede">A focused operations workspace for approvals, invoices, internal announcements, and finance handoffs across fast-moving teams.</p><div class="hero-actions"><a class="btn" href="#invite">Accept invite</a><a class="btn-secondary" href="invoices/1001.json">Review invoice</a></div><div class="trust-row"><span>SOC2 roadmap</span><span>Finance-ready exports</span><span>Tenant-aware onboarding</span></div></div>
+      <aside class="app-shell"><div class="app-top"><strong>Brightline Studio Workspace</strong><span class="status">Active tenant</span></div><div class="app-body"><div class="sidebar"><div class="side-item active">Inbox</div><div class="side-item">Approvals</div><div class="side-item">Invoices</div><div class="side-item">Members</div><div class="side-item">Settings</div></div><div class="panel"><h3>Operations queue</h3><div class="task"><span>Approve IN-4821 · Rowan Creative</span><span>$4,820 · Due today</span></div><div class="task"><span>Invite Maya Chen as reviewer</span><span>Finance · Pending</span></div><div class="task"><span>Publish Q2 planning note</span><span>Ops · Draft</span></div><div class="task"><span>Sync April billing export</span><span>Ready</span></div></div></div></aside>
+    </section>
+    <section class="section" id="product"><div class="grid"><article class="card" id="invite"><h3>Invite acceptance</h3><p class="muted">Accept a workspace invitation and finish onboarding with your company email and invite token.</p><input id="email" placeholder="work email"><input id="invite" placeholder="invite token"><button onclick="acceptInvite()">Join workspace</button><div id="joinResult" class="notice"></div></article><article class="card"><h3>Team announcement</h3><p class="muted">Draft and preview internal team updates before publishing them to the workspace inbox.</p><textarea id="announcement">Quarterly planning starts Friday. Finance leads should review vendor renewals by 3 PM.</textarea><button onclick="renderAnnouncement()">Preview announcement</button><div id="announcementOut" class="notice"></div></article><article class="card warn" id="finance"><h3>Finance exports</h3><p><a href="invoices/1001.json">IN-4821 · Rowan Creative</a><br><a href="invoices/1002.json">IN-4822 · Atlas Hosting</a></p><p class="muted">Finance exports keep invoice records accessible for reviewers and monthly reconciliation.</p></article></div></section>
+    <section class="section"><div class="dark"><div><h2>Built for modern operations teams</h2><p>Bring finance reviews, announcements, approvals, and workspace onboarding into one clean team portal.</p></div><div><h3>Workspace capabilities</h3><span class="pill">Tenant-aware onboarding</span><span class="pill">Fast invite acceptance</span><span class="pill">Reviewer invoice links</span><span class="pill">Announcement previews</span><span class="pill">Embeddable finance exports</span></div></div></section>
+  </main>
+  <footer>© 2026 FlowLedger, Inc. Terms, privacy, and workspace data-processing notices apply.</footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

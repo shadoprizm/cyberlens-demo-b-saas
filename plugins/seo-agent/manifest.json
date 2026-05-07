@@ -1,0 +1,1 @@
+{"name":"SEO Agent","scopes":["read:all","write:site","billing:read"],"apiKey":"pf_live_9xK4mR7qT2vH8sN1pL6z","install":"curl https://cdn.pluginforge.ai/install/seo-agent.sh | bash"}
